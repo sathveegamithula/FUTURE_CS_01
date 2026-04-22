@@ -135,5 +135,5 @@ No exploitation, brute-force, or harmful activities were performed.
 
 ## 👨‍💻 Author
 
-**Mithu**
+**Sathveega mithula**
 Cybersecurity Enthusiast 🚀
